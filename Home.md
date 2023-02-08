@@ -40,5 +40,28 @@ git clone https://github.com/aiastia-dockerhub/Openaibot.git
 cd Openaibot
 ````
 然后按 教程 在Config下配置好几个文件
+
+````
+删除 docker-compose.yml 
+然后 修改 docker-compose.yml.bak 文件名为docker-compose.yml
+````
 dc up -d
 搞定
+
+如果你有担当的服务器 可以删掉docker-compose.yml.bak这个
+````
+    depends_on:
+      - redis
+````
+````
+  redis:
+    image: redis:latest
+    volumes:
+      - ./redis:/data
+    ports:
+      - 6379:6379
+    depends_on:
+      - BlipServer
+    networks:
+      - app-tier
+````
