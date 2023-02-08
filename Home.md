@@ -7,3 +7,38 @@ chmod a+x /usr/local/bin/docker-compose
 ln -s /usr/local/bin/docker-compose /usr/bin/dc
 dc -v
 ````
+如果 你需要 BlipServer
+````
+git clone https://github.com/aiastia-dockerhub/BlipServer
+cd BlipServer
+````
+然后 编辑 config.toml 
+````
+device = "cuda" #or cpu
+没gpu 改 cpu 
+然后 保存后
+````
+````
+dc up -d
+````
+如果你需要 MoeGoe 
+````
+git clone https://github.com/aiastia-dockerhub/MoeGoe 
+cd MoeGoe
+````
+然后在 model 下放模型 （自己去下载）像这样
+````
+model
+|---- somemodel.pth
+|---- somemodel.pth.json (== config.json)
+|---- info.json
+````
+
+正式安装 Openaibot 
+````
+git clone https://github.com/aiastia-dockerhub/Openaibot.git
+cd Openaibot
+````
+然后按 教程 在Config下配置好几个文件
+dc up -d
+搞定
