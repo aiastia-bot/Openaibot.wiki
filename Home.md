@@ -1,4 +1,4 @@
-Welcome to the Openaibot wiki!
+ARM 和AMD Openaibot wiki!
 安装好 docker 和 docker-compose
 ````
 sudo apt  install docker.io -y
