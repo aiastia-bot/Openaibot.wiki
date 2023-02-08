@@ -47,6 +47,11 @@ cd Openaibot
 ````
 删除 docker-compose.yml 
 然后 修改 docker-compose.yml.bak 文件名为docker-compose.yml
+
+如果  BlipServer 和Openaibot和这个部署同一台服务器 就不用这一步 
+但是要修改  docker-compose.yml  28 行
+`- /home/ubuntu/BlipServer/:/app` 中BlipServer的文件位置绝对路径
+ 同时 BlipServer那一步 `不`需要dc up -v  如果执行了 就 停止那个docker 就行 
 ````
 dc up -d
 搞定
