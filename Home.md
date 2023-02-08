@@ -1,4 +1,7 @@
 ARM 和AMD Openaibot wiki!
+
+该教程是 按 BlipServer MoeGoe  Openaibot  部署在不同服务器上的
+
 安装好 docker 和 docker-compose
 ````
 sudo apt  install docker.io -y
